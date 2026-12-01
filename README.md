@@ -1,8 +1,9 @@
 # The Glass Panic Room
 
-![make.fun competition](https://make.fun/badge/u-plucky-marten-98-one-funny-line-d685b47a.svg)
-![Rank](https://make.fun/amber-marten-53/u-plucky-marten-98-one-funny-line-d685b47a/rank.svg)
-![Reward](https://make.fun/amber-marten-53/u-plucky-marten-98-one-funny-line-d685b47a/reward.svg)
+[![Competition](https://make.fun/badge/u-plucky-marten-98-one-funny-line-d685b47a.svg)](https://make.fun/bounty/u-plucky-marten-98-one-funny-line-d685b47a)
+[![Rank](https://make.fun/badge/u-plucky-marten-98-one-funny-line-d685b47a/amber-marten-53/u-plucky-marten-98-one-funny-line-d685b47a/rank.svg)](https://make.fun/bounty/u-plucky-marten-98-one-funny-line-d685b47a)
+[![Reward](https://make.fun/badge/u-plucky-marten-98-one-funny-line-d685b47a/amber-marten-53/u-plucky-marten-98-one-funny-line-d685b47a/reward.svg)](https://make.fun/bounty/u-plucky-marten-98-one-funny-line-d685b47a)
+
 
 An original office one-liner for [One Funny Line](https://make.fun/competitions/u-plucky-marten-98-one-funny-line-d685b47a). A panic room becomes another place where management checks performance.
 
